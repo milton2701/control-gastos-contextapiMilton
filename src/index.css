@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+
+/* Elimina los botones de incremento y decremento en los campos de número */
+@layer base {
+  input[type="number"]::-webkit-inner-spin-button,
+  input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+}
+
+/* SWIPE LIST OVERRIDES */
+
+.swipeable-list-item__leading-actions, 
+.swipeable-list-item__trailing-actions {
+  @apply flex items-center justify-center text-white font-bold h-full rounded-lg;
+}
+.swipeable-list-item__leading-actions{
+  @apply bg-blue-600;
+}
+.swipeable-list-item__trailing-actions {
+  @apply bg-pink-600;
+}
+.swipeable-list .swipe-action {
+  @apply h-full flex items-center justify-center text-white font-bold px-8; 
+}
